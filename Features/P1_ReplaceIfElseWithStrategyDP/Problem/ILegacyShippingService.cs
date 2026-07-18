@@ -2,6 +2,7 @@
 {
     public interface ILegacyShippingService
     {
-        ShippingResponse HandleShippingRequest(ShippingRequest request);
+        ShippingResponse HandleShippingRequestV1(ShippingRequest request);
+        ShippingResponse HandleShippingRequestV2(ShippingRequest request);
     }
 }

@@ -23,7 +23,7 @@ namespace ProblemSolving.Controllers
         {
             try
             {
-                var result = _legacyShippingService.HandleShippingRequest(request);
+                var result = _legacyShippingService.HandleShippingRequestV2(request);
                 return Ok(result);
             }
             catch (ArgumentException ex)
