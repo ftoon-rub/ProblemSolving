@@ -1,0 +1,78 @@
+### Standard
+POST http://localhost:5068/api/
+Content-Type: application/json
+
+{
+  "shippingType": 1,
+  "senderName": "Ali",
+  "senderAddress": "123 King Fahd Rd",
+  "senderCity": "Riyadh",
+  "senderCountry": "SA",
+  "recipientName": "Sara",
+  "recipientAddress": "45 Olaya St",
+  "recipientCity": "Jeddah",
+  "recipientCountry": "SA",
+  "weightKg": 4.5,
+  "lengthCm": 30,
+  "widthCm": 20,
+  "heightCm": 15,
+  "isFragile": false,
+  "hasInsurance": true,
+  "declaredValue": 200,
+  "customerId": "CUST-001",
+  "isPriorityCustomer": false,
+  "paymentMethod": "CreditCard"
+}
+
+### Express
+POST http://localhost:5068/api/
+Content-Type: application/json
+
+{
+  "shippingType": 2,
+  "senderName": "Ali",
+  "senderAddress": "123 King Fahd Rd",
+  "senderCity": "Riyadh",
+  "senderCountry": "SA",
+  "recipientName": "Sara",
+  "recipientAddress": "45 Olaya St",
+  "recipientCity": "Jeddah",
+  "recipientCountry": "SA",
+  "weightKg": 4.5,
+  "lengthCm": 30,
+  "widthCm": 20,
+  "heightCm": 15,
+  "isFragile": true,
+  "hasInsurance": true,
+  "declaredValue": 200,
+  "customerId": "CUST-002",
+  "isPriorityCustomer": true,
+  "paymentMethod": "CreditCard"
+}
+
+### International
+POST http://localhost:5068/api/
+Content-Type: application/json
+
+{
+  "shippingType": 3,
+  "senderName": "Ali",
+  "senderAddress": "123 King Fahd Rd",
+  "senderCity": "Riyadh",
+  "senderCountry": "SA",
+  "recipientName": "John",
+  "recipientAddress": "10 Baker St",
+  "recipientCity": "London",
+  "recipientCountry": "UK",
+  "weightKg": 12,
+  "lengthCm": 50,
+  "widthCm": 40,
+  "heightCm": 30,
+  "isFragile": false,
+  "hasInsurance": true,
+  "declaredValue": 500,
+  "customerId": "CUST-003",
+  "isPriorityCustomer": false,
+  "paymentMethod": "CreditCard",
+  "customsDeclarationNumber": "CDN-99871"
+}
